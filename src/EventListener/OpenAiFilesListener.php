@@ -126,7 +126,7 @@ class OpenAiFilesListener
                 if (!$file) {
                     $errorMessage = 'File not found (invalid or missing file reference). Please reselect the file.';
                 } else {
-                    $errorMessage = 'File not found: '.$file->path.'. Looked in: '.($absolutePath ?? 'unknown').'.';
+                    $errorMessage = 'File not found: '.$file->path.'. Looked in: '.($absolutePath ?: 'unknown').'.';
                 }
 
                 Message::addError($errorMessage);
