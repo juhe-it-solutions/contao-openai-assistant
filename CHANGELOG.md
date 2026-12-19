@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Tested with PHP 8.6: the extension runs on it without changes.
+
 ## [3.1.0] - 2026-10-27
 
 Reports chatbot failures in the Contao system log and, optionally, by email. Run `contao:migrate` after updating.

@@ -65,8 +65,8 @@ jobs:
     name: PHPUnit (PHP ${{ matrix.php }}, Contao ${{ matrix.contao }})
     runs-on: ubuntu-latest
 
-    # 3.0 is Contao-6-only. Test both the minimum supported PHP version and the
-    # current PHP release as blocking compatibility gates.
+    # 3.0 is Contao-6-only. Test the minimum supported PHP version, 8.5 and the
+    # current PHP release (8.6) as blocking compatibility gates.
     strategy:
       fail-fast: false
       matrix:
@@ -74,6 +74,8 @@ jobs:
           - php: '8.4'
             contao: '^6.0'
           - php: '8.5'
+            contao: '^6.0'
+          - php: '8.6'
             contao: '^6.0'
 
     steps:
