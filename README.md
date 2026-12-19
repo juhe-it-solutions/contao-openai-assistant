@@ -18,7 +18,7 @@ It uses OpenAI's Responses API and Conversations API at runtime. Knowledge-base 
 ## Requirements
 
 - Contao 5.3 or newer
-- PHP 8.2 or newer
+- PHP 8.2 or newer (tested up to PHP 8.6)
 - OpenAI API key with access to Responses, Conversations, Files and Vector Stores
 
 ## Installation

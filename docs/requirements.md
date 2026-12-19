@@ -2,7 +2,7 @@
 
 ## Runtime
 
-- PHP 8.2 or newer
+- PHP 8.2 or newer (tested up to PHP 8.6)
 - Contao 5.3 or newer
 - `symfony/http-client`
 - Composer-managed installation

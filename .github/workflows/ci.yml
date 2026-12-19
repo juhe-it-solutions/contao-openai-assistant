@@ -69,8 +69,9 @@ jobs:
     runs-on: ubuntu-latest
 
     # Test the lowest supported Contao line (5.3 LTS on PHP 8.2) and the newest
-    # (5.7 on PHP 8.3; it requires PHP >= 8.3). The in-between lines (5.4-5.6)
-    # are end-of-life and receive no fixes, so they are deliberately not tested.
+    # (5.7 on PHP 8.3; it requires PHP >= 8.3), plus 5.7 on the newest PHP
+    # release (8.6). The in-between lines (5.4-5.6) are end-of-life and receive
+    # no fixes, so they are deliberately not tested.
     strategy:
       fail-fast: false
       matrix:
@@ -78,6 +79,8 @@ jobs:
           - php: '8.2'
             contao: '5.3.*'
           - php: '8.3'
+            contao: '5.7.*'
+          - php: '8.6'
             contao: '5.7.*'
 
     steps:
