@@ -4,7 +4,7 @@ The GitHub Actions workflows are intentionally small and mirror the local develo
 
 ## CI
 
-`.github/workflows/ci.yml` runs on changes to `main` and `develop`, and on pull requests to `main`. PHP 8.4 and 8.5 are blocking compatibility targets for Contao 6. The workflow checks:
+`.github/workflows/ci.yml` runs on changes to `main` and `develop`, and on pull requests to `main`. PHPUnit runs on PHP 8.4, 8.5 and 8.6 as blocking compatibility targets for Contao 6; Composer audit runs on PHP 8.4 and 8.5. To add a new PHP version, see [Testing a new PHP version](testing-a-new-php-version.md). The workflow checks:
 
 - Composer metadata
 - PHP syntax in `src/`, `tests/`, and `contao/`
