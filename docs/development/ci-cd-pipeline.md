@@ -4,13 +4,16 @@ The GitHub Actions workflows are intentionally small and mirror the local develo
 
 ## CI
 
-`.github/workflows/ci.yml` runs on code changes to `main`, `develop` and pull requests to `main`. It uses PHP 8.2 and checks:
+`.github/workflows/ci.yml` runs on code changes to `main`, `develop` and `2.x`, and on pull requests to `main` and `2.x`. Documentation-only changes are ignored. It checks:
 
 - Composer metadata
-- PHP syntax in `src/`
+- PHP syntax in `src/`, `tests/` and `contao/` (PHP 8.2)
 - ECS code style
 - PHPStan level 5
-- Composer audit
+- PHPUnit on Contao 5.3 with PHP 8.2, Contao 5.7 with PHP 8.3, and Contao 5.7 with PHP 8.6
+- Composer audit on Contao 5.3 with PHP 8.2 and Contao 5.7 with PHP 8.3
+
+To add a new PHP version, see [Testing a new PHP version](testing-a-new-php-version.md).
 
 ## Release
 
